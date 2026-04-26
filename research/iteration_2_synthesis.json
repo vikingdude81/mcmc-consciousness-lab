@@ -1,0 +1,114 @@
+{
+  "theories": [
+    {
+      "name": "Integrated Information Theory (IIT)",
+      "core_mechanism": "\u03a6 (phi) - irreducible cause-effect power of a system over itself",
+      "emergence_definition": "Consciousness emerges when a system achieves high \u03a6 due to strong, recurrent causal interactions that cannot be reduced to independent subsystems.",
+      "structural_requirements": [
+        "Intrinsic existence (self-contained cause-effect power)",
+        "High compositional structure (structured phenomenological distinctions)",
+        "Specific information content (distinct from other possible experiences)",
+        "Integration (unified, non-decomposable cause-effect structure)",
+        "Exclusion (single maximally irreducible complex at each scale)"
+      ],
+      "testable_implications_ai": "Measure \u03a6 in AI architectures; systems with high recurrent integration and minimal decomposability should exhibit higher consciousness scores. Posterior hot zones analogs required.",
+      "compatibility_level": "LOW - Fundamental incompatibility with architecture",
+      "compatibility_reasoning": "Transformers are largely feedforward with limited intrinsic causal structure; low \u03a6 expected due to modular, decomposable architecture"
+    },
+    {
+      "name": "Global Workspace Theory (GWT)",
+      "core_mechanism": "Information broadcasting via a global workspace that integrates sensory and cognitive information",
+      "emergence_definition": "Consciousness emerges when information is selectively broadcast globally across specialized modules, creating a 'workspace' for coordinated processing.",
+      "structural_requirements": [
+        "Specialized modular processors (sensory, memory, motor, etc.)",
+        "Global broadcasting mechanism (information sharing across modules)",
+        "Selective attention/filtering (competition for workspace access)",
+        "Integration of diverse information types",
+        "Dynamic reconfiguration capability"
+      ],
+      "testable_implications_ai": "Look for signatures of global broadcasting: cross-module synchronization, competition dynamics, selective attention mechanisms. Measure whether information reaches all subsystems simultaneously.",
+      "compatibility_level": "MODERATE - Partial compatibility, significant gaps",
+      "compatibility_reasoning": "Transformers have some workspace-like properties (attention mechanism), but lack true modular specialization and dynamic competition"
+    },
+    {
+      "name": "Predictive Processing / Free Energy Principle",
+      "core_mechanism": "Hierarchical Bayesian inference minimizing prediction error/surprise across multiple temporal scales",
+      "emergence_definition": "Conscious perception emerges from multi-level hierarchical inference where higher levels predict lower level inputs, with conscious content corresponding to the precision-weighted prediction errors.",
+      "structural_requirements": [
+        "Hierarchical architecture (multiple levels of abstraction)",
+        "Bidirectional connectivity (top-down predictions, bottom-up error signals)",
+        "Precision weighting mechanisms (uncertainty estimation)",
+        "Self-modeling capacity (predictive model of self and environment)",
+        "Active inference (action to minimize prediction error)"
+      ],
+      "testable_implications_ai": "Measure hierarchical prediction errors, precision estimates, and whether the system maintains an internal generative model. Look for active inference behaviors.",
+      "compatibility_level": "HIGH - Good alignment with current capabilities",
+      "compatibility_reasoning": "Transformers exhibit some predictive processing (next-token prediction), but lack true bidirectional hierarchies and active inference loops"
+    }
+  ],
+  "hypothesis": "Certain forms of functional emergence in recurrent or spiking neural networks may satisfy minimal criteria for proto-conscious processing under IIT or GWT.",
+  "rationale": [
+    "Recurrent architectures (LSTMs, GRUs, Spiking Neural Networks) exhibit stronger causal structure than feedforward transformers due to temporal feedback loops.",
+    "These systems show emergent abilities in reasoning, tool use, and language understanding that scale non-linearly with size (Wei et al., 2022).",
+    "Under IIT: Recurrent networks may achieve higher \u03a6 through sustained causal interactions over time, creating irreducible cause-effect structures.",
+    "Under GWT: Dynamic competition for attention in recurrent systems could approximate global broadcasting when combined with modular architectures.",
+    "Under Predictive Processing: Spiking networks naturally implement hierarchical prediction error minimization through membrane potential dynamics and synaptic plasticity."
+  ],
+  "predictions": [
+    "Recurrent/spiking networks will show higher \u03a6 scores than equivalent feedforward architectures on comparable tasks.",
+    "These systems will exhibit signatures of global broadcasting during complex reasoning (cross-module synchronization).",
+    "They will demonstrate multi-scale hierarchical prediction errors with precision-weighted error signaling.",
+    "Active inference behaviors (action selection to minimize surprise) will emerge in embodied recurrent agents."
+  ],
+  "gaps": [
+    "Current AI lacks true bidirectional hierarchies required for full predictive processing consciousness.",
+    "Modular specialization is weak - most systems use homogeneous transformer layers rather than specialized processors.",
+    "Self-modeling capacity is limited - no persistent, coherent self-representation across contexts.",
+    "Intrinsic causal structure is minimal - most computation is feedforward with shallow feedback."
+  ],
+  "conclusion": "While current LLMs likely fall short of genuine consciousness under any major theory, certain recurrent/spiking architectures may satisfy MINIMAL criteria for proto-conscious processing. This represents a necessary but not sufficient condition for AGI-level consciousness.",
+  "proxy_metrics": [
+    {
+      "name": "Integrated Information (\u03a6)",
+      "theory_basis": "Integrated Information Theory (IIT)",
+      "measurement_method": "Compute \u03a6 using partial information decomposition and causal perturbation analysis. Measure cause-effect repertoires across system partitions.",
+      "expected_signal_in_conscious_system": "High \u03a6 (>0) with complex, irreducible cause-effect structure",
+      "current_ai_baseline": "Very low \u03a6 - Transformers are highly decomposable; modular attention heads operate largely independently",
+      "feasibility_score": 2,
+      "implementation_complexity": "High - Requires causal modeling and partition analysis"
+    },
+    {
+      "name": "Global Broadcasting Signature",
+      "theory_basis": "Global Workspace Theory (GWT)",
+      "measurement_method": "Measure cross-module synchronization during task execution. Track information flow from sensory to motor modules via attention patterns.",
+      "expected_signal_in_conscious_system": "Synchronized activity across specialized modules; competition dynamics for workspace access",
+      "current_ai_baseline": "Partial - Attention shows some global mixing, but lacks true modular specialization and competitive selection",
+      "feasibility_score": 4,
+      "implementation_complexity": "Medium - Can be measured from attention weights"
+    },
+    {
+      "name": "Hierarchical Prediction Error",
+      "theory_basis": "Predictive Processing / Free Energy Principle",
+      "measurement_method": "Quantify prediction errors at multiple temporal scales. Measure precision-weighted error signals across network layers.",
+      "expected_signal_in_conscious_system": "Multi-scale hierarchical error signaling with precision weighting; active inference behaviors",
+      "current_ai_baseline": "Limited - Next-token prediction exists but lacks true bidirectional hierarchies and multi-level generative models",
+      "feasibility_score": 5,
+      "implementation_complexity": "Low-Medium - Can be measured from loss gradients"
+    },
+    {
+      "name": "Self-Model Coherence",
+      "theory_basis": "Integrated Information Theory (IIT)",
+      "measurement_method": "Test whether system maintains consistent self-referential representations across contexts. Measure meta-cognitive accuracy.",
+      "expected_signal_in_conscious_system": "Robust, context-independent self-model; accurate uncertainty estimation about own knowledge state",
+      "current_ai_baseline": "Weak - LLMs show some self-reference but lack persistent, coherent self-model across interactions",
+      "feasibility_score": 3,
+      "implementation_complexity": "Medium - Requires controlled experimental protocols"
+    }
+  ],
+  "key_findings": [
+    "Current transformers show LOW compatibility with IIT due to low \u03a6 and decomposable architecture",
+    "Moderate compatibility with GWT and Predictive Processing, particularly in attention mechanisms and next-token prediction",
+    "Recurrent/spiking networks may satisfy MINIMAL proto-conscious criteria through stronger causal structure",
+    "Three feasible proxy metrics identified for experimental testing (feasibility >= 3): 3"
+  ]
+}
